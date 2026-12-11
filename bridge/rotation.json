@@ -1,0 +1,6 @@
+{
+  "idle_anticlockwise": {"type": "volume", "step": -4},
+  "idle_clockwise": {"type": "volume", "step": 4},
+  "hold_anticlockwise": {"type": "key", "key": "tab", "modifiers": ["control", "shift"]},
+  "hold_clockwise": {"type": "key", "key": "tab", "modifiers": ["control"]}
+}
