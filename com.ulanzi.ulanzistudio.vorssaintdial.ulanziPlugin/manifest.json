@@ -1,0 +1,106 @@
+{
+  "Author": "Community prototype (unofficial)",
+  "Name": "Vorssaint Dial Bridge - Native macOS Volume HUD",
+  "Description": "Vorssaint controls with native macOS volume-key output, 80ms key hold, and per-knob settings.",
+  "Icon": "assets/dial.svg",
+  "Version": "0.9.8",
+  "Category": "Vorssaint",
+  "CategoryIcon": "assets/dial.svg",
+  "CodePath": "plugin/app.html",
+  "Type": "JavaScript",
+  "PrivateAPI": false,
+  "UUID": "com.ulanzi.ulanzistudio.vorssaintdial",
+  "Actions": [
+    {
+      "Name": "Vorssaint radial menu dial (Mac helper)",
+      "Icon": "assets/dial.svg",
+      "UUID": "com.ulanzi.ulanzistudio.vorssaintdial.encoder",
+      "Tooltip": "Click to open/select Vorssaint; select knob to configure normal and held rotation in Ulanzi Studio.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Devices": [
+        "Dial"
+      ],
+      "Encoder": {
+        "layout": "$UA1"
+      },
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Name": "Ready",
+          "Image": "assets/dial.svg"
+        },
+        {
+          "Name": "Menu",
+          "Image": "assets/dial-active.svg"
+        }
+      ],
+      "PropertyInspectorPath": "property-inspector/inspector.html"
+    },
+    {
+      "Name": "Vorssaint shortcut test (button)",
+      "Icon": "assets/dial.svg",
+      "UUID": "com.ulanzi.ulanzistudio.vorssaintdial.testkey",
+      "Tooltip": "Sends the opening shortcut through the macOS helper",
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "Dial"
+      ],
+      "States": [
+        {
+          "Name": "Test",
+          "Image": "assets/dial.svg"
+        }
+      ]
+    },
+    {
+      "Name": "SDK volume UP (test)",
+      "UUID": "com.ulanzi.ulanzistudio.vorssaintdial.sdkvolup",
+      "Icon": "assets/dial.svg",
+      "Tooltip": "Experimental: sends VolumeUp via $UD.hotkey(). Does not use the macOS helper.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "Dial"
+      ],
+      "States": [
+        {
+          "Name": "Test",
+          "Image": "assets/dial.svg"
+        }
+      ]
+    },
+    {
+      "Name": "SDK volume DOWN (test)",
+      "UUID": "com.ulanzi.ulanzistudio.vorssaintdial.sdkvoldown",
+      "Icon": "assets/dial.svg",
+      "Tooltip": "Experimental: sends VolumeDown via $UD.hotkey(). Does not use the macOS helper.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "Dial"
+      ],
+      "States": [
+        {
+          "Name": "Test",
+          "Image": "assets/dial.svg"
+        }
+      ]
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12.0"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.4.4"
+  }
+}
