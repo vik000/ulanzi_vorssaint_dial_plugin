@@ -1,0 +1,20 @@
+# Generated per-install credentials, SDK files and locally compiled libraries
+**/plugin/bridge-config.js
+**/libs/
+**/SDK_LICENSE.txt
+**/*.dylib
+**/config.json
+**/studio-settings.json
+**/last-v*-backup.txt
+**/backup-before-*/
+
+# Python and Node output
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+.DS_Store
+
+# Logs and local data
+*.log
+*.log.*
